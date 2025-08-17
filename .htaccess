@@ -1,0 +1,8 @@
+# For security reasons, don't allow directory browsing
+Options -Indexes
+
+# Deny all access to this folder
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ - [F,L]
+</IfModule>
